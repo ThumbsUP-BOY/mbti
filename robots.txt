@@ -1,0 +1,4 @@
+# GitHub 프로젝트 페이지의 robots.txt 참고 파일입니다. 도메인 루트의 robots.txt가 실제 크롤러 표준 경로입니다.
+User-agent: *
+Allow: /mbti/
+Sitemap: https://thumbsup-boy.github.io/mbti/sitemap.xml

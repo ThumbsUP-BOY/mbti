@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 공개 콘텐츠만 등록; 개인 기록 화면은 제외합니다. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://thumbsup-boy.github.io/mbti/</loc></url>
+  <url><loc>https://thumbsup-boy.github.io/mbti/sub/test.html</loc></url>
+  <url><loc>https://thumbsup-boy.github.io/mbti/sub/characters.html</loc></url>
+  <url><loc>https://thumbsup-boy.github.io/mbti/sub/career.html</loc></url>
+  <url><loc>https://thumbsup-boy.github.io/mbti/sub/education.html</loc></url>
+  <url><loc>https://thumbsup-boy.github.io/mbti/sub/references.html</loc></url>
+</urlset>

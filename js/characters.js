@@ -1,6 +1,6 @@
 /* 사용자 확정: 8개 전래동화·고전소설·설화, 16개 유형. 작품의 행동과 교육적 해석을 구분합니다. */
 // 웹 콘텐츠 버전은 문항·채점 버전과 별도로 관리합니다.
-window.FOLK_CONTENT_VERSION='2.0.1';
+window.FOLK_CONTENT_VERSION='2.1.0';
 window.FOLK_STORIES=[
  {id:'heungbu',title:'흥부와 놀부',sourceTitle:'흥부전',members:['ESFJ','ESTJ'],summary:'배려와 자원 관리를 통해 서로 다른 선택을 살펴봅니다.',url:'https://encykorea.aks.ac.kr/Article/E0066012'},
  {id:'kongjwi',title:'콩쥐팥쥐',sourceTitle:'콩쥐팥쥐전',members:['ISFJ','ESTP'],summary:'어려운 상황에 대응하는 꾸준함과 행동력을 비교합니다.',url:'https://encykorea.aks.ac.kr/Article/E0058658'},

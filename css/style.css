@@ -31,3 +31,45 @@
 /* 개별 인물 삽화: img/characters/{소문자 유형}.png 파일을 각 결과 및 도감에서 보여 줍니다. */
 .result-animal{overflow:hidden;border-radius:20px;box-shadow:none;background:#E6EFFF}.result-portrait{width:100%;height:100%;display:block;object-fit:cover;aspect-ratio:1/1}.card-portrait{width:115px;height:115px;display:block;object-fit:cover;border-radius:13px;border:1px solid #CEDDF2}.card-portrait+.type-tag{align-self:flex-start;margin-top:6px}.character-top{align-items:flex-start;gap:10px;flex-wrap:wrap}.dialog-portrait{width:min(100%,180px);display:block;border:1px solid #CEDDF2;border-radius:15px;margin:0 auto 12px}.explore-portrait{width:104px;height:104px;object-fit:cover;border-radius:12px;border:1px solid #CEDDF2;display:block}.record-portrait{width:100%;height:100%;border-radius:10px;object-fit:cover;display:block}.record-icon{overflow:hidden}.character-body h3{margin-top:14px}
 @media(max-width:820px){.card-portrait{width:95px;height:95px}.explore-portrait{width:85px;height:85px}}@media(max-width:480px){.card-portrait{width:110px;height:110px}.explore-portrait{width:64px;height:64px}}
+
+/* v2.1.0 — 한지 위에 푸른 먹빛을 얹은 전통 동화책 디자인.
+   배경 파일 img/hanji-background.jpg와 색상 변수는 이곳에서 교체할 수 있습니다. */
+:root{--paper:#f8f1e3;--cream:#efe4cf;--line:#d4c4aa;--white:#fffdf7;--muted:#4a5a6c;--shadow:0 8px 26px #182b4d12;--radius:16px}
+body{background-color:var(--paper);background-image:linear-gradient(180deg,#fffaf066,#fffaf019),url('../img/hanji-background.jpg');background-size:cover;background-position:center top;background-attachment:fixed}
+#site-header{background:linear-gradient(90deg,#fffaf4f5,#fcf5e7f5);border-bottom:3px double #a49c86;box-shadow:0 3px 14px #163D780c}
+.brand-mark{background:#163D78;color:#fff8df;border:2px double #d9b979;border-radius:6px;box-shadow:inset 0 0 0 2px #163d78}
+.nav-code{background:#f3e8d3;border-color:#b8a687;color:var(--dark-blue)}
+.nav a.active:after{height:4px;background:var(--dark-blue);clip-path:polygon(0 50%,10% 15%,92% 0,100% 50%,85% 85%,15% 100%)}
+#site-footer{background:#e9dfcc;border-top:3px double #b7a68b}
+.hero{border:3px double #9f927b;border-radius:12px;box-shadow:0 10px 25px #163d7819}
+.hero:after{background:linear-gradient(90deg,#fff8e9f5 0%,#fff8e9e8 29%,#fff8e979 51%,transparent 74%)}
+.panel,.journey-card,.question-card{background:linear-gradient(135deg,#fffdf8f4,#f8f0e3f4);border-color:#cbbba1;box-shadow:0 5px 24px #41351b0c}
+.page-heading{border-bottom:3px double #b4a387;padding-left:4px}
+.question-card{border-radius:12px;margin:24px 0;padding-top:20px}
+.question-card legend{background:#f8efdc;box-shadow:0 2px 5px #47392312;border:1px solid #d7c6aa;border-radius:5px;padding:8px 12px;line-height:1.55}
+.question-number{color:var(--dark-blue)}
+.question-head{padding:14px 0;border-bottom:3px double #d0bea0}
+.intro-illustration,.return-band{background:linear-gradient(145deg,#f7e9cf,#e8edf1);border:1px solid #c8b797}
+.journey-icon{background:#e9e3d6;border:1px solid #c6b596}
+.notice{background:#f2ead9;border-color:#d7cbb3;border-left:4px solid var(--dark-blue)}
+.btn-primary{background:var(--dark-blue);border:1px solid #142d56;box-shadow:inset 0 0 0 2px #ffffff24,0 4px 9px #163d7821;border-radius:6px}
+.btn-secondary{background:#fffaf0;border-color:#aa997e;border-radius:6px}
+.code-form input,select{background:#fffdf6;border-color:#bba98a}
+.paired-character,.basis{background:#f7f0e3;border-color:#c9bca5}
+.result-story .story-art,.card-portrait,.result-portrait,.explore-portrait{border-color:#b9aa8e}
+.progress-track{background:#e8ddc6}
+.progress-track span{background:linear-gradient(90deg,#163d78,#245bc7)}
+/* 붓으로 직접 체크한 듯한 먹빛 실루엣. 원래 라디오 input과 키보드 접근성 유지. */
+.likert-choice span{position:relative;overflow:hidden;border-color:#cbbb9e;background:#fffaf0;color:#4b5360;border-radius:7px;min-height:82px;transition:background .15s,border-color .15s,box-shadow .15s}
+.likert-choice:hover span{border-color:#163d78;background:#eee4d0}
+.likert-choice input:checked+span{background:#f1e3c9;border:2px solid #263547;color:#182b4d;font-weight:800;box-shadow:inset 0 0 0 2px #fff9e9}
+.likert-choice input:checked+span::after{content:"";position:absolute;width:31px;height:28px;right:7px;top:5px;background:linear-gradient(130deg,#31302e 0%,#10131a 42%,#20242b 75%,#111 100%);clip-path:polygon(1% 47%,8% 43%,18% 49%,28% 61%,36% 67%,49% 44%,65% 23%,83% 7%,98% 0,89% 13%,77% 29%,62% 51%,45% 81%,37% 98%,29% 91%,19% 75%,9% 62%);transform-origin:bottom left;animation:ink-stamp .22s cubic-bezier(.2,.6,.3,1);filter:drop-shadow(1px 1px 0 #1c1c1c66);pointer-events:none}
+@keyframes ink-stamp{from{opacity:0;transform:scale(.68) rotate(-15deg)}to{opacity:1;transform:scale(1) rotate(0deg)}}
+.likert-choice input:checked+span b{color:#182b4d}
+.likert-choice input:focus-visible+span{outline:3px solid var(--royal-blue);outline-offset:3px}
+.seo-fallback{background:#fffdf2bd;padding:24px;border:1px solid #cbbba1;border-radius:10px}
+.seo-fallback .fallback-links{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+@media(max-width:820px){body{background-attachment:scroll;background-size:auto 1100px;background-repeat:repeat-y}.hero:after{background:linear-gradient(180deg,#fff8e9f3 0%,#fff8e9dc 38%,#fff8e947 68%,transparent 95%)}.question-card legend{padding:6px 8px}.likert-choice span{min-height:70px}.likert-choice input:checked+span::after{width:22px;height:22px;right:2px;top:2px}}
+@media(max-width:420px){.likert-choice input:checked+span::after{height:17px;width:18px;right:1px;top:1px}.likert-choice span{min-height:67px}}
+@media(prefers-reduced-motion:reduce){.likert-choice input:checked+span::after{animation:none}}
+@media print{body{background:white!important}}
